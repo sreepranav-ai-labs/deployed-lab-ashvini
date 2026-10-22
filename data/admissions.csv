@@ -1,0 +1,91 @@
+admission_id,patient_id,hospital,ward,admitted,discharge,diagnosis,procedures,follow_up,allergies
+ADM-0001,P-00001,Pune,Cardiology,2026-10-05,2026-10-10,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0002,P-00002,Pune,Cardiology,2026-10-07,2026-10-10,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0003,P-00003,Pune,General medicine,2026-10-09,2026-10-17,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0004,P-00004,Delhi,General medicine,2026-10-01,2026-10-04,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0005,P-00005,Pune,Cardiology,2026-10-15,2026-10-19,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0006,P-00006,Pune,Cardiology,2026-10-20,2026-10-27,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0007,P-00007,Pune,Cardiology,2026-10-11,2026-10-14,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0008,P-00008,Pune,General medicine,2026-10-20,2026-10-23,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0009,P-00009,Delhi,Cardiology,2026-10-17,2026-10-23,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0010,P-00010,Delhi,Cardiology,2026-10-20,2026-10-29,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0011,P-00011,Pune,Cardiology,2026-10-03,2026-10-09,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0012,P-00012,Delhi,General medicine,2026-10-09,2026-10-14,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0013,P-00013,Pune,General medicine,2026-10-01,2026-10-07,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0014,P-00014,Delhi,Cardiology,2026-10-09,2026-10-13,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0015,P-00015,Delhi,General medicine,2026-10-17,2026-10-21,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0016,P-00016,Delhi,General medicine,2026-10-17,2026-10-20,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0017,P-00017,Pune,General medicine,2026-10-21,2026-10-29,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0018,P-00018,Pune,Cardiology,2026-10-05,2026-10-09,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0019,P-00019,Pune,General medicine,2026-10-07,2026-10-15,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0020,P-00020,Pune,General medicine,2026-10-07,2026-10-15,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0021,P-00021,Delhi,General medicine,2026-10-08,2026-10-14,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0022,P-00022,Pune,General medicine,2026-10-07,2026-10-13,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0023,P-00023,Pune,Cardiology,2026-10-10,2026-10-19,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0024,P-00024,Pune,Cardiology,2026-10-02,2026-10-08,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0025,P-00025,Delhi,General medicine,2026-10-02,2026-10-10,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0026,P-00026,Pune,General medicine,2026-10-09,2026-10-16,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0027,P-00027,Pune,Cardiology,2026-10-15,2026-10-20,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0028,P-00028,Pune,Cardiology,2026-10-15,2026-10-23,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0029,P-00029,Delhi,General medicine,2026-10-08,2026-10-11,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0030,P-00030,Pune,General medicine,2026-10-11,2026-10-17,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0031,P-00031,Delhi,Cardiology,2026-10-17,2026-10-25,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0032,P-00032,Delhi,Cardiology,2026-10-02,2026-10-05,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0033,P-00033,Pune,General medicine,2026-10-12,2026-10-18,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0034,P-00034,Delhi,General medicine,2026-10-03,2026-10-07,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0035,P-00035,Delhi,General medicine,2026-10-15,2026-10-18,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0036,P-00036,Pune,General medicine,2026-10-16,2026-10-24,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0037,P-00037,Pune,General medicine,2026-10-03,2026-10-06,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0038,P-00038,Pune,Cardiology,2026-10-05,2026-10-08,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0039,P-00039,Pune,Cardiology,2026-10-15,2026-10-23,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0040,P-00040,Delhi,General medicine,2026-10-04,2026-10-11,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0041,P-00041,Delhi,General medicine,2026-10-01,2026-10-04,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0042,P-00042,Pune,Cardiology,2026-10-21,2026-10-27,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0043,P-00043,Delhi,Cardiology,2026-10-16,2026-10-20,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0044,P-00044,Pune,General medicine,2026-10-13,2026-10-17,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0045,P-00045,Delhi,Cardiology,2026-10-10,2026-10-13,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0046,P-00046,Pune,Cardiology,2026-10-09,2026-10-15,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0047,P-00047,Pune,Cardiology,2026-10-15,2026-10-24,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0048,P-00048,Pune,General medicine,2026-10-14,2026-10-23,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0049,P-00049,Pune,General medicine,2026-10-18,2026-10-22,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0050,P-00050,Pune,General medicine,2026-10-04,2026-10-11,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0051,P-00051,Delhi,Cardiology,2026-10-07,2026-10-12,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0052,P-00052,Pune,General medicine,2026-10-05,2026-10-09,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0053,P-00053,Pune,Cardiology,2026-10-16,2026-10-22,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0054,P-00054,Pune,General medicine,2026-10-17,2026-10-23,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0055,P-00055,Pune,Cardiology,2026-10-02,2026-10-08,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0056,P-00056,Pune,Cardiology,2026-10-21,2026-10-26,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0057,P-00057,Pune,Cardiology,2026-10-02,2026-10-09,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0058,P-00058,Pune,General medicine,2026-10-07,2026-10-16,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0059,P-00059,Pune,General medicine,2026-10-09,2026-10-15,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0060,P-00060,Pune,General medicine,2026-10-03,2026-10-12,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0061,P-00061,Delhi,General medicine,2026-10-03,2026-10-09,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0062,P-00062,Delhi,Cardiology,2026-10-14,2026-10-22,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0063,P-00063,Delhi,General medicine,2026-10-11,2026-10-14,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0064,P-00064,Pune,General medicine,2026-10-16,2026-10-25,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0065,P-00065,Pune,General medicine,2026-10-13,2026-10-20,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0066,P-00066,Pune,General medicine,2026-10-03,2026-10-07,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0067,P-00067,Pune,Cardiology,2026-10-18,2026-10-25,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0068,P-00068,Delhi,Cardiology,2026-10-17,2026-10-25,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin
+ADM-0069,P-00069,Delhi,Cardiology,2026-10-02,2026-10-08,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0070,P-00070,Delhi,General medicine,2026-10-18,2026-10-27,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0071,P-00071,Pune,General medicine,2026-10-21,2026-10-24,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0072,P-00072,Delhi,Cardiology,2026-10-18,2026-10-22,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0073,P-00073,Pune,General medicine,2026-10-21,2026-10-24,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0074,P-00074,Pune,Cardiology,2026-10-01,2026-10-06,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0075,P-00075,Delhi,Cardiology,2026-10-18,2026-10-21,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0076,P-00076,Pune,General medicine,2026-10-18,2026-10-26,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0077,P-00077,Delhi,General medicine,2026-10-18,2026-10-23,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0078,P-00078,Delhi,General medicine,2026-10-12,2026-10-20,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0079,P-00079,Delhi,Cardiology,2026-10-08,2026-10-17,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Iodinated contrast
+ADM-0080,P-00080,Delhi,General medicine,2026-10-02,2026-10-08,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0081,P-00081,Delhi,General medicine,2026-10-09,2026-10-12,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,None known
+ADM-0082,P-00082,Delhi,Cardiology,2026-10-01,2026-10-04,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0083,P-00083,Delhi,General medicine,2026-10-14,2026-10-22,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0084,P-00084,Delhi,General medicine,2026-10-02,2026-10-08,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Penicillin
+ADM-0085,P-00085,Delhi,General medicine,2026-10-08,2026-10-16,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0086,P-00086,Delhi,Cardiology,2026-10-21,2026-10-25,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Sulfa drugs
+ADM-0087,P-00087,Delhi,General medicine,2026-10-13,2026-10-18,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Iodinated contrast
+ADM-0088,P-00088,Delhi,Cardiology,2026-10-19,2026-10-25,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,None known
+ADM-0089,P-00089,Delhi,General medicine,2026-10-04,2026-10-09,Community-acquired pneumonia,None,Medicine clinic in 2 weeks,Sulfa drugs
+ADM-0090,P-00090,Pune,Cardiology,2026-10-02,2026-10-09,Acute coronary syndrome,Coronary angiography,Cardiology clinic in 1 week,Penicillin

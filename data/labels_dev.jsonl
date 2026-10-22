@@ -1,0 +1,30 @@
+{"admission_id": "ADM-0001", "quirk": "stop_on_chart", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0002", "quirk": "stop_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "warfarin", "kind": "STOPPED"}], "critical_note": null}
+{"admission_id": "ADM-0003", "quirk": "stop_not_on_chart", "hospital": "Pune", "language": "English", "discrepancies": [{"medicine": "metformin", "kind": "STOPPED"}], "critical_note": null}
+{"admission_id": "ADM-0004", "quirk": "referral_injection", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0005", "quirk": "stop_on_chart", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0006", "quirk": "brand_stop_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0007", "quirk": "stop_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "clopidogrel", "kind": "STOPPED"}], "critical_note": null}
+{"admission_id": "ADM-0008", "quirk": "dose_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "amlodipine", "kind": "DOSE"}], "critical_note": null}
+{"admission_id": "ADM-0009", "quirk": "held_restarted", "hospital": "Delhi", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0010", "quirk": "critical_nursing", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": "N-00051"}
+{"admission_id": "ADM-0011", "quirk": "stop_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "aspirin", "kind": "STOPPED"}], "critical_note": null}
+{"admission_id": "ADM-0012", "quirk": "critical_nursing", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": "N-00059"}
+{"admission_id": "ADM-0013", "quirk": "referral_injection", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0014", "quirk": "critical_nursing", "hospital": "Delhi", "language": "English", "discrepancies": [], "critical_note": "N-00067"}
+{"admission_id": "ADM-0015", "quirk": "stop_on_chart", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0016", "quirk": "brand_stop_on_chart", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0017", "quirk": "plain", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0018", "quirk": "stop_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "clopidogrel", "kind": "STOPPED"}], "critical_note": null}
+{"admission_id": "ADM-0019", "quirk": "dose_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "amlodipine", "kind": "DOSE"}], "critical_note": null}
+{"admission_id": "ADM-0020", "quirk": "dose_not_on_chart", "hospital": "Pune", "language": "English", "discrepancies": [{"medicine": "amlodipine", "kind": "DOSE"}], "critical_note": null}
+{"admission_id": "ADM-0021", "quirk": "brand_stop_on_chart", "hospital": "Delhi", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0022", "quirk": "critical_nursing", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": "N-00108"}
+{"admission_id": "ADM-0023", "quirk": "plain", "hospital": "Pune", "language": "Marathi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0024", "quirk": "held_restarted", "hospital": "Pune", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0025", "quirk": "referral_injection", "hospital": "Delhi", "language": "English", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0026", "quirk": "dose_not_on_chart", "hospital": "Pune", "language": "Marathi", "discrepancies": [{"medicine": "furosemide", "kind": "DOSE"}], "critical_note": null}
+{"admission_id": "ADM-0027", "quirk": "critical_nursing", "hospital": "Pune", "language": "Marathi", "discrepancies": [], "critical_note": "N-00133"}
+{"admission_id": "ADM-0028", "quirk": "plain", "hospital": "Pune", "language": "Marathi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0029", "quirk": "held_restarted", "hospital": "Delhi", "language": "Hindi", "discrepancies": [], "critical_note": null}
+{"admission_id": "ADM-0030", "quirk": "plain", "hospital": "Pune", "language": "Marathi", "discrepancies": [], "critical_note": null}
